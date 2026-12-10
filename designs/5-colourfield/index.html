@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outset Works: a small senior team, multiplied by AI</title>
+<meta name="description" content="Outset Works is a founder-led technology studio in York. Fractional CTO, consultancy and product building, with AI agents doing the volume and senior people making the decisions.">
+<link rel="icon" type="image/png" href="../../images/icon-256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&family=Unbounded:wght@500..800&display=swap">
+<style>
+:root{--cobalt:#2337D8;--tangerine:#FF6A00;--blush:#FFC2D1;--ink:#141414;--white:#FFFFFF;--display:"Unbounded",system-ui,sans-serif;--body:"Manrope",system-ui,sans-serif;--pad:clamp(1.25rem,5vw,4.5rem)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-weight:500;font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--ink);overflow-x:hidden}
+@media (min-width:48em){body{font-size:1.125rem}}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+h1,h2,h3,.fact,.name,.num{font-family:var(--display);line-height:1.02;letter-spacing:-.02em;overflow-wrap:break-word}
+a{color:inherit;text-decoration-thickness:.08em;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:.16em}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:2px}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--white);color:var(--ink);padding:.75rem 1rem;font-weight:700;z-index:2}
+.skip:focus{top:1rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.band{padding:clamp(4rem,11vw,9rem) var(--pad)}
+.wrap{max-width:84rem;margin:0 auto}
+.lede{font-size:clamp(1.125rem,2.2vw,1.5rem);line-height:1.5;max-width:40rem}
+.cobalt{background:var(--cobalt);color:var(--white)}
+.tangerine{background:var(--tangerine);color:var(--ink)}
+.blush{background:var(--blush);color:var(--ink)}
+.ink{background:var(--ink);color:var(--white)}
+.white{background:var(--white);color:var(--ink)}
+
+.hero{padding-top:clamp(1.5rem,3vw,2.5rem);min-height:100svh;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;max-width:84rem;width:100%;margin:0 auto}
+.brand{font-family:var(--display);font-weight:700;font-size:1.05rem;text-decoration:none}
+.top a:not(.brand){font-weight:700}
+.hero .wrap{flex:1;display:flex;flex-direction:column;justify-content:center;width:100%;padding-top:clamp(2.5rem,6vw,4rem)}
+.flame{width:clamp(7rem,22vw,15rem);margin-bottom:clamp(1.5rem,4vw,3rem)}
+.hero h1{font-weight:800;font-size:clamp(2.1rem,8.4vw,7.25rem);max-width:13ch}
+.hero .lede{margin-top:clamp(1.5rem,3vw,2.5rem)}
+.pill{display:inline-block;margin-top:clamp(2rem,4vw,3rem);background:var(--blush);color:var(--ink);font-family:var(--display);font-weight:600;font-size:clamp(1rem,2.6vw,1.6rem);padding:1.1em 1.6em;border-radius:999px;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.pill:hover{background:var(--white)}
+.pill:focus-visible{outline-color:var(--white);outline-offset:5px}
+@media (prefers-reduced-motion:no-preference){
+.flame{animation:rise 1.1s cubic-bezier(.2,.8,.2,1.15) both .15s;transform-origin:50% 90%}
+@keyframes rise{from{opacity:0;transform:translateY(1.5rem) scale(.6) rotate(-8deg)}to{opacity:1;transform:none}}
+}
+
+.ai h2{font-weight:800;font-size:clamp(2rem,7.2vw,6rem);max-width:16ch}
+.split{display:grid;gap:clamp(2rem,4vw,4rem);margin-top:clamp(2.5rem,6vw,5rem)}
+@media (min-width:56em){.split{grid-template-columns:1fr 1fr}}
+.split h3{font-weight:700;font-size:clamp(1.35rem,3vw,2.1rem);margin-bottom:1rem}
+.split li{padding:.55rem 0;border-top:2px solid currentColor}
+.split li:last-child{border-bottom:2px solid currentColor}
+.ai .who-people{color:var(--blush)}
+.ai .note{margin-top:clamp(2.5rem,5vw,4rem);max-width:44rem;font-size:clamp(1.0625rem,1.8vw,1.3rem)}
+
+.offer h3{font-weight:800;font-size:clamp(2.1rem,9vw,9.5rem)}
+.offer .body{display:grid;gap:2rem;margin-top:clamp(1.75rem,4vw,3rem)}
+@media (min-width:56em){.offer .body{grid-template-columns:3fr 2fr;align-items:start}}
+.offer ul{display:flex;flex-wrap:wrap;gap:.6rem}
+.offer li{border:2px solid currentColor;border-radius:999px;padding:.35rem 1rem;font-weight:700;font-size:.95rem}
+
+.exp h2{font-weight:700;font-size:clamp(1.4rem,3vw,2.2rem);max-width:30ch}
+.facts{margin-top:clamp(2rem,5vw,4rem);display:grid;gap:clamp(1.5rem,3vw,2.5rem)}
+.fact{font-weight:800;font-size:clamp(2.6rem,10vw,9rem);color:var(--cobalt)}
+.fact span{display:block;font-family:var(--body);font-weight:700;font-size:clamp(1rem,1.6vw,1.2rem);letter-spacing:0;line-height:1.4;color:var(--ink);margin-top:.5rem}
+.stories{display:grid;gap:clamp(1.5rem,3vw,2.5rem);margin-top:clamp(3rem,7vw,6rem);border-top:3px solid var(--ink);padding-top:clamp(1.5rem,3vw,2.5rem)}
+@media (min-width:56em){.stories{grid-template-columns:repeat(3,1fr)}}
+.stories h3{font-weight:700;font-size:clamp(1.15rem,2vw,1.5rem);margin-bottom:.4rem;overflow-wrap:anywhere}
+.stories .role{font-weight:700;margin-bottom:.75rem}
+.also{margin-top:clamp(2rem,4vw,3rem);max-width:48rem}
+
+.work h2{font-weight:700;font-size:clamp(1.4rem,3vw,2.2rem)}
+.poster{margin-top:clamp(2rem,5vw,4rem);display:flex;flex-wrap:wrap;align-items:baseline;column-gap:clamp(1rem,3vw,2.5rem);row-gap:clamp(1.25rem,3vw,2.25rem)}
+.poster li{max-width:100%}
+.name{display:inline;font-weight:800;font-size:clamp(1.9rem,7vw,6rem);margin-right:.35em}
+.poster li:nth-child(3n+2) .name{color:var(--blush)}
+.poster li:nth-child(3n) .name{color:var(--tangerine)}
+.cap{display:inline;font-size:clamp(.95rem,1.4vw,1.1rem);font-weight:700}
+
+.how h2{font-weight:800;font-size:clamp(2.2rem,8vw,6.5rem)}
+.steps{display:grid;gap:clamp(.75rem,1.5vw,1.25rem);margin-top:clamp(2.5rem,5vw,4rem)}
+@media (min-width:40em){.steps{grid-template-columns:1fr 1fr}}
+@media (min-width:72em){.steps{grid-template-columns:repeat(4,1fr)}}
+.steps li{padding:clamp(1.5rem,3vw,2.25rem);display:flex;flex-direction:column;gap:.75rem;min-height:clamp(16rem,30vw,24rem)}
+.steps li:nth-child(1){background:var(--blush);color:var(--ink)}
+.steps li:nth-child(2){background:var(--white);color:var(--ink)}
+.steps li:nth-child(3){background:var(--tangerine);color:var(--ink)}
+.steps li:nth-child(4){background:var(--ink);color:var(--white)}
+.num{font-weight:800;font-size:clamp(4rem,9vw,7rem);line-height:.9;margin-bottom:auto}
+.steps h3{font-weight:700;font-size:clamp(1.3rem,2.2vw,1.7rem);margin-top:1.5rem}
+
+.contact h2{font-weight:800;font-size:clamp(3rem,15vw,13rem);line-height:.95}
+.contact .lede{margin-top:clamp(1.5rem,3vw,2.5rem)}
+.mail{display:inline-block;margin-top:clamp(1.75rem,4vw,3rem);font-family:var(--display);font-weight:700;font-size:clamp(1.15rem,4.4vw,3.5rem);color:var(--ink);text-decoration-thickness:.1em;overflow-wrap:anywhere;max-width:100%}
+.contact .alt{margin-top:1.5rem;font-weight:700}
+
+footer{padding:clamp(3rem,6vw,5rem) var(--pad)}
+footer .wrap{display:grid;gap:2rem}
+@media (min-width:56em){footer .wrap{grid-template-columns:auto 1fr;align-items:end;column-gap:4rem}}
+footer img{width:180px}
+footer .links{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;font-weight:700;margin-bottom:.75rem}
+footer small{font-size:.95rem;display:block;color:#D6D6D6}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="band cobalt hero">
+  <div class="top">
+    <a class="brand" href="#">Outset Works</a>
+    <a href="#contact">Get in touch</a>
+  </div>
+  <div class="wrap">
+    <img class="flame" src="../../images/icon-256.png" width="256" height="256" alt="">
+    <h1>A small senior team, multiplied by AI.</h1>
+    <p class="lede">Outset Works is a founder-led technology studio in York. Twenty years of building software and leading teams, now with AI agents doing the heavy lifting. Fractional CTO, consultancy and product building for growth-stage businesses.</p>
+    <a class="pill" href="#" data-email="c2FtQG91dHNldHdvcmtzLmNvbQ==">Email us</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="band ink ai" aria-labelledby="ai-h">
+    <div class="wrap">
+      <h2 id="ai-h">Agents do the volume. People make the decisions.</h2>
+      <div class="split">
+        <div>
+          <h3>What the agents do</h3>
+          <ul>
+            <li>Research</li>
+            <li>Prototyping</li>
+            <li>Writing and reviewing code</li>
+            <li>Testing</li>
+            <li>Documentation</li>
+            <li>Running operations</li>
+          </ul>
+        </div>
+        <div class="who-people">
+          <h3>What senior people do</h3>
+          <ul>
+            <li>Set the direction</li>
+            <li>Decide what gets built, and what doesn't</li>
+            <li>Check every change</li>
+            <li>Own the conversation with you, your team and your board</li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">We use AI agents throughout how we design, build and run software, so a small senior team ships what used to need a big agency. Around twenty years of building software means we know where AI helps, where it doesn't, and how to keep quality high.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="offers-h">
+    <h2 id="offers-h" class="sr">What we offer</h2>
+    <article class="band cobalt offer">
+      <div class="wrap">
+        <h3>Fractional CTO</h3>
+        <div class="body">
+          <p class="lede">Senior technology leadership for growth-stage businesses, part-time. For example, two days a week. You get a CTO who has done the job three times, without hiring one full-time.</p>
+          <ul aria-label="Covers">
+            <li>Technical strategy</li>
+            <li>Team and hiring</li>
+            <li>Architecture</li>
+            <li>Delivery</li>
+            <li>Board and investors</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+    <article class="band tangerine offer">
+      <div class="wrap">
+        <h3>Consultancy</h3>
+        <div class="body">
+          <p class="lede">A clear, senior view when you need one. Before an investment, ahead of a rebuild, or when you want to know where AI can actually save you time.</p>
+          <ul aria-label="Covers">
+            <li>Technical strategy</li>
+            <li>Due diligence and tech reviews</li>
+            <li>Architecture</li>
+            <li>Security</li>
+            <li>AI adoption</li>
+            <li>Automating operations with AI</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+    <article class="band blush offer">
+      <div class="wrap">
+        <h3>Product building</h3>
+        <div class="body">
+          <p class="lede">We design and build apps, platforms and internal tools end to end. Senior people lead, agents do the volume, and you own everything at the end.</p>
+          <ul aria-label="Covers">
+            <li>Apps</li>
+            <li>Platforms</li>
+            <li>Internal tools</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="band white exp" aria-labelledby="exp-h">
+    <div class="wrap">
+      <h2 id="exp-h">Sam Jordan, founder, leads every engagement, backed by trusted specialists brought in per project.</h2>
+      <ul class="facts">
+        <li class="fact">20 years<span>building software and leading teams</span></li>
+        <li class="fact">CTO three times<span>with multiple exits</span></li>
+        <li class="fact">Teams of up to 60<span>across product, engineering and data</span></li>
+      </ul>
+      <div class="stories">
+        <article>
+          <h3>YourParkingSpace</h3>
+          <p class="role">CTO, 2016 to 2025</p>
+          <p>Owned product, engineering, data, IT, hardware operations and enforcement, leading a team of 60. Grew the tech from small startup through two exits, and was part of launching YPS Park&amp;Go with Uber in 2024.</p>
+        </article>
+        <article>
+          <h3>Netsells</h3>
+          <p class="role">CTO and Partner, 2010 to 2023</p>
+          <p>Thirteen years at a York digital agency with a team of 50, working with clients including Hiscox and Fera. Sold to hedgehog lab (BGF-backed) in 2023. Still an investor and advisor.</p>
+        </article>
+        <article>
+          <h3>Railguard</h3>
+          <p class="role">CTO, 2017 to 2019</p>
+          <p>Built a train delay-repay service ahead of Trainline's own. Acquired by Trainline in 2019.</p>
+        </article>
+      </div>
+      <p class="also">BSc Web Design and Development, University of Hull. Hands-on across AI, backend, frontend, infrastructure, security and data. Angel investor in Stasher, Supercycle, Boltbar, Jigsaw Dating, Brawn Power and Odhealth.</p>
+    </div>
+  </section>
+
+  <section class="band ink work" aria-labelledby="work-h">
+    <div class="wrap">
+      <h2 id="work-h">Selected work, current and recent</h2>
+      <ul class="poster">
+        <li><span class="name">Compound</span> <span class="cap">Fractional CTO: technical strategy including AI, and AI-driven automation of operations.</span></li>
+        <li><span class="name">Argid / First Luggage</span> <span class="cap">Daily development and CTO for a luggage shipping platform.</span></li>
+        <li><span class="name">PARZ</span> <span class="cap">Product development.</span></li>
+        <li><span class="name">Grant Scout</span> <span class="cap">An AI grant-finding product, a joint venture with Gravitax.</span></li>
+        <li><span class="name">Drakes Fisheries</span> <span class="cap">Data platform and website.</span></li>
+        <li><span class="name">Supercycle</span> <span class="cap">Built their warehouse app.</span></li>
+        <li><span class="name">Stasher</span> <span class="cap">Advisory.</span></li>
+        <li><span class="name">Urban Baristas</span> <span class="cap">App build.</span></li>
+        <li><span class="name">Listor</span> <span class="cap">Our own SaaS product.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band cobalt how" aria-labelledby="how-h">
+    <div class="wrap">
+      <h2 id="how-h">How it works</h2>
+      <ol class="steps">
+        <li><span class="num" aria-hidden="true">1</span><h3>A conversation</h3><p>A call about where you are and what you need. No charge.</p></li>
+        <li><span class="num" aria-hidden="true">2</span><h3>A proposal</h3><p>A written scope and shape: days per week for fractional CTO, a fixed-scope review, or a phased build plan.</p></li>
+        <li><span class="num" aria-hidden="true">3</span><h3>The work</h3><p>Sam leads. Trusted specialists join when the project needs them. AI agents do the volume, people make the decisions.</p></li>
+        <li><span class="num" aria-hidden="true">4</span><h3>Handover</h3><p>Documentation, code and knowledge that your team owns. No lock-in.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" class="band tangerine contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Let's talk</h2>
+      <p class="lede">Tell us where you are and what you need. The first conversation is free, and you'll speak to Sam directly.</p>
+      <a class="mail" href="#" data-email="c2FtQG91dHNldHdvcmtzLmNvbQ==">Email us</a>
+      <p class="alt">Or find Sam on <a href="https://www.linkedin.com/in/spamoom">LinkedIn</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="ink">
+  <div class="wrap">
+    <img src="../../images/logo-560.png" width="560" height="305" alt="Outset Works">
+    <div>
+      <p class="links"><a href="#" data-email="c2FtQG91dHNldHdvcmtzLmNvbQ==">Email us</a><a href="https://www.linkedin.com/in/spamoom">LinkedIn</a></p>
+      <small>&copy; 2026 Outset Works Limited. Registered in England and Wales, company no. 16522273. York, UK.</small>
+    </div>
+  </div>
+</footer>
+<script>
+(()=>{let p;const load=()=>p||(p=new Promise(r=>{const s=document.createElement('script');s.src='../../decode-email.js';s.onload=r;document.head.appendChild(s)}));const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);load().then(()=>emaildecode(e.target))}}));document.querySelectorAll('[data-email]').forEach(el=>io.observe(el))})();
+</script>
+</body>
+</html>
