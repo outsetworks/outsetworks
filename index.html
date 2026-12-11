@@ -1,35 +1,226 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OutsetWorks</title>
-    <link rel="icon" href="images/icon.png" type="image/png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        .logo-color {
-            color: #FF6A00;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outset Works: senior technology leadership, with AI doing the heavy lifting</title>
+<meta name="description" content="Outset Works is a founder-led technology studio in York. Fractional CTO, consultancy and product building, delivered by a small senior team using AI agents throughout design and development.">
+<link rel="canonical" href="https://outsetworks.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Outset Works">
+<meta property="og:title" content="Outset Works: senior technology leadership, with AI doing the heavy lifting">
+<meta property="og:description" content="Outset Works is a founder-led technology studio in York. Fractional CTO, consultancy and product building, delivered by a small senior team using AI agents throughout design and development.">
+<meta property="og:url" content="https://outsetworks.com/">
+<meta property="og:image" content="https://outsetworks.com/images/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/images/icon-256.png" sizes="256x256" type="image/png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script async src="https://plausible.outsetworks.com/js/pa-VIsK3xqy_J2pNqec_9-Tl.js"></script>
+<script>window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};if(location.hostname.endsWith('outsetworks.com'))plausible.init()</script>
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Outset Works Limited", "alternateName": "Outset Works", "url": "https://outsetworks.com/", "logo": "https://outsetworks.com/images/icon-256.png", "identifier": {"@type": "PropertyValue", "propertyID": "Companies House company number", "value": "16522273"}, "address": {"@type": "PostalAddress", "addressLocality": "York", "addressCountry": "GB"}, "founder": {"@type": "Person", "name": "Sam Jordan", "sameAs": "https://www.linkedin.com/in/spamoom"}, "sameAs": ["https://find-and-update.company-information.service.gov.uk/company/16522273"]}</script>
 </head>
-<body class="bg-[#0F0F0E] text-white font-sans flex flex-col min-h-screen">
-    <main class="flex flex-col items-center justify-center flex-grow">
-        <img src="images/logo.png" alt="OutsetWorks Logo" class="h-16 w-auto mb-4">
-        <p class="text-lg text-gray-400">Technology strategy, delivery, and leadership.</p>
-        <a class="email-hidden mt-4 text-sm logo-color hover:opacity-80 transition-opacity" href="#" data-email="c2FtQG91dHNldHdvcmtzLmNvbQ==">[email&#8209;protected]</a>
-    </main>
-    <script>
-        const emailtag = document.querySelector('.email-hidden');
-        let observer = new IntersectionObserver((entries) => {
-            entries.map((entry) => {
-                if (entry.isIntersecting) {
-                    let script = document.createElement('script');
-                    script.onload = function () { emaildecode(entry.target); };
-                    script.src = 'decode-email.js';
-                    document.head.appendChild(script);
-                }
-            });
-        }).observe(emailtag);
-    </script>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="/" aria-label="Outset Works, home"><img src="/images/icon-256.png" alt="" width="26" height="26">Outset Works</a>
+<nav aria-label="Primary"><ul><li><a href="/#services">Services</a></li><li><a href="/ai/">AI</a></li><li><a href="/products/">Products</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
+</div>
+</header>
+<main id="main">
+<section class="hero" id="top">
+<div class="wrap hero-grid">
+<div>
+<h1>Twenty years across the whole stack, now shipping faster and better with AI agents.</h1>
+<p class="lede">Outset is a founder-led technology studio in York. Strategy, product, engineering, data, infrastructure and security, led at every stage from startup to exit. AI agents take on the research, code and testing, so work ships sooner, and every change is reviewed before it goes live.</p>
+<div class="actions">
+<a class="btn" href="#" data-email="c2FtQG91dHNldHdvcmtzLmNvbQ==">Email us</a>
+<a class="link" href="#services">See how we can help</a>
+</div>
+</div>
+<figure>
+<div class="run" role="group" aria-label="Example agent session">
+<div class="run-bar">
+<span class="ttl"><img src="/images/icon-256.png" alt="" width="16" height="16">outset / new-booking-flow</span>
+<span class="status" id="run-status">running</span>
+</div>
+<ol id="run">
+<li class="cmd"><span class="who">$</span><span class="act">outset run new-booking-flow</span></li>
+<li><span class="who">agent</span><span class="act"><b>research</b> mapping the current checkout and its edge cases</span></li>
+<li><span class="who">agent</span><span class="act"><b>research</b> summarising what customers report about booking</span></li>
+<li><span class="who">agent</span><span class="act"><b>draft</b> several options for the new flow, with prototypes</span></li>
+<li class="human"><span class="who">sam</span><span class="act"><b>decide</b> chose the simplest option: fewer steps, same data model</span></li>
+<li><span class="who">agent</span><span class="act"><b>build</b> writing the booking service and interface</span></li>
+<li><span class="who">agent</span><span class="act"><b>test</b> running the suite and an accessibility pass</span></li>
+<li><span class="who">agent</span><span class="act"><b>review</b> flagged a retry edge case on payment, fixed</span></li>
+<li class="human"><span class="who">sam</span><span class="act"><b>review</b> read the diff, asked for one change, approved</span></li>
+<li class="ship"><span class="who">shipped</span><span class="act"><b>deploy</b> live in production, docs updated</span></li>
+</ol>
+<div class="run-foot">
+<span class="key"><i style="background:var(--muted)"></i>Agent work</span>
+<span class="key"><i style="background:var(--orange)"></i>Human checkpoint</span>
+<span class="key"><i style="background:var(--green)"></i>Shipped</span>
+</div>
+</div>
+<figcaption>An illustration of how a piece of work moves through our process, not a real client log.</figcaption>
+</figure>
+</div>
+</section>
+<section id="approach">
+<div class="wrap">
+<div class="head">
+<h2>AI across the whole job, not just the code.</h2>
+<p>We use AI agents from the first research through to running the software in production. That lets a small senior team ship what used to need a big agency, without lowering the bar.</p>
+</div>
+<div class="split">
+<div class="agents">
+<h3><i aria-hidden="true"></i>Handed to agents</h3>
+<ul>
+<li>Research<span>Reading codebases, documents and the market so we start from facts.</span></li>
+<li>Prototyping<span>Several options drafted quickly, so choices are made on something real.</span></li>
+<li>Writing and reviewing code<span>The bulk of implementation, plus a first review pass on every change.</span></li>
+<li>Testing and documentation<span>Tests written alongside the code, and docs kept current as it changes.</span></li>
+<li>Running operations<span>Routine operational work automated, with people alerted when it matters.</span></li>
+</ul>
+</div>
+<div class="people">
+<h3><i aria-hidden="true"></i>Kept with people</h3>
+<ul>
+<li>Set direction<span>What to build, what not to build, and why. Agreed with you up front.</span></li>
+<li>Choose between options<span>Judgement on trade-offs: cost, risk, speed and what your team can maintain.</span></li>
+<li>Check every change<span>Nothing ships without a person reading it and approving it.</span></li>
+<li>Own architecture and security<span>The decisions that are expensive to get wrong stay with experienced people.</span></li>
+<li>Lead the conversation<span>With your team, your board and your investors.</span></li>
+</ul>
+</div>
+</div>
+<p class="note"><a class="link" href="/ai/">More on how we use AI</a></p>
+<p class="note">This is grounded in around twenty years of building software and leading teams. We know where AI helps, where it doesn't, and how to keep quality high when it's doing much of the work.</p>
+</div>
+</section>
+<section id="services">
+<div class="wrap">
+<div class="head">
+<h2>Three ways to work with us</h2>
+<p>Every engagement is led by Sam Jordan, founder and director, with trusted specialists brought in when a project needs them.</p>
+</div>
+<div class="offers">
+<article class="offer lead">
+<h3><a href="/fractional-cto/">Fractional CTO</a></h3>
+<p>Senior technology leadership for growth-stage businesses, part-time. For example, two days a week.</p>
+<ul>
+<li>Technical strategy, including where AI fits</li>
+<li>Team structure and hiring</li>
+<li>Architecture and technical decisions</li>
+<li>Delivery: getting the right things shipped</li>
+<li>The conversation with your board and investors</li>
+</ul>
+<p class="foot">For businesses that need a CTO's experience before they need, or can justify, a full-time one.</p>
+<div class="did"><h4>Experience</h4><ul><li>YourParkingSpace</li><li>Netsells</li><li>Compound Pensions</li><li>Railguard</li></ul></div>
+</article>
+<article class="offer">
+<h3><a href="/consultancy/">Consultancy</a></h3>
+<p>Focused, senior input on a specific question. We have run technical due diligence for investors and been through it as the company being bought, so we know what each side needs from it.</p>
+<ul>
+<li>Technical strategy</li>
+<li>Technical due diligence, either side of a deal</li>
+<li>Tech reviews</li>
+<li>Architecture</li>
+<li>Security</li>
+<li>AI adoption</li>
+<li>Automating operations with AI</li>
+</ul>
+<div class="did"><h4>Experience</h4><ul><li>YourParkingSpace</li><li>Stasher</li><li>Due diligence for investors and acquirers</li></ul></div>
+</article>
+<article class="offer">
+<h3><a href="/product-building/">Product building</a></h3>
+<p>Designing and building software end to end, with agents doing the volume.</p>
+<ul>
+<li>Apps</li>
+<li>Platforms</li>
+<li>Internal tools</li>
+<li>Design through to launch</li>
+</ul>
+<div class="did"><h4>Experience</h4><ul><li>Compound Pensions</li><li>Railguard</li><li>Drakes Fisheries</li><li>Supercycle</li><li>PARZ</li><li>Grant Scout</li><li>Argid / First Luggage</li><li>NuWealth (formerly Wombat)</li><li>Hiscox</li><li>Warburtons</li><li>Costa Coffee</li><li>Trainline</li><li>Toolstation</li><li>NHS</li><li>TPP</li><li>Signature Rail</li><li>Swimming Teachers' Association</li><li>Fera</li><li>SpecFox</li><li>Jigsaw</li></ul></div>
+</article>
+</div>
+</div>
+</section>
+<section id="products">
+<div class="wrap about">
+<div class="head">
+<h2>Our own products</h2>
+</div>
+<div class="about-body">
+<p>Alongside client work, we design and build products of our own, for the App Store and beyond. A lot of that work draws on nearly a decade in parking and mobility: apps for drivers on iPhone and in the car with Apple CarPlay.</p>
+<p><a class="link" href="/products/">See our products</a></p>
+</div>
+</div>
+</section>
+<section id="experience">
+<div class="wrap about">
+<div class="head">
+<h2>Who leads the work</h2>
+</div>
+<div class="about-body">
+<p>Sam Jordan founded Outset after nine years as CTO of YourParkingSpace, growing its technology from a small startup to a team of 60. Before that, Sam spent thirteen years as CTO and partner at Netsells, a York agency, and was CTO of Railguard until Trainline bought it.</p>
+<p><a class="link" href="/about/">More about Outset</a></p>
+</div>
+</div>
+</section>
+<section id="process">
+<div class="wrap">
+<div class="head">
+<h2>How engagements work</h2>
+<p>The same four stages whether it's a fractional role, a review or a build.</p>
+</div>
+<ol class="pipe">
+<li><span class="n" aria-hidden="true">1</span><h3>A conversation</h3><p>A call about where you are and what you need. No charge.</p></li>
+<li><span class="n" aria-hidden="true">2</span><h3>A proposal</h3><p>A written scope and shape: days per week for a fractional CTO, a fixed-scope review, or a phased build plan.</p></li>
+<li><span class="n" aria-hidden="true">3</span><h3>The work</h3><p>Sam leads. Trusted specialists join when the project needs them. AI agents handle much of the building; Sam reviews and approves every change.</p></li>
+<li><span class="n" aria-hidden="true">4</span><h3>Handover</h3><p>Documentation, code and knowledge that your team owns. No lock-in.</p></li>
+</ol>
+</div>
+</section>
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="cpanel">
+<div>
+<h2>Start with a conversation</h2>
+<p>Tell us where you are and what you need. If we're not the right fit, we'll say so.</p>
+</div>
+<div class="actions">
+<a class="btn" href="#" data-email="c2FtQG91dHNldHdvcmtzLmNvbQ==">Email us</a>
+<a class="link" href="https://www.linkedin.com/in/spamoom" rel="noopener">Sam Jordan on LinkedIn</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="fcols">
+<div>
+<a class="brand" href="/"><img src="/images/icon-256.png" alt="" width="26" height="26">Outset Works</a>
+<p>A founder-led technology studio in York.</p>
+</div>
+<div><h2>Services</h2><ul><li><a href="/fractional-cto/">Fractional CTO</a></li><li><a href="/consultancy/">Consultancy</a></li><li><a href="/product-building/">Product building</a></li></ul></div>
+<div><h2>Company</h2><ul><li><a href="/ai/">How we use AI</a></li><li><a href="/products/">Our products</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+<div><h2>Get in touch</h2><ul><li><a href="#" data-email="c2FtQG91dHNldHdvcmtzLmNvbQ==">Email us</a></li><li><a href="https://www.linkedin.com/in/spamoom" rel="noopener">LinkedIn</a></li></ul></div>
+</div>
+<div class="flegal">
+<p>Outset Works Limited. Registered in England and Wales, company no. 16522273. York, UK.</p>
+<p><a href="/privacy/">Privacy</a> &nbsp; <a href="/legal/">Legal</a> &nbsp; &copy; 2026 Outset Works Limited</p>
+</div>
+</div>
+</footer>
+<script src="/assets/site.js"></script>
+<script>
+(()=>{const items=[...document.querySelectorAll('#run li')],st=document.getElementById('run-status'),done=()=>{st.textContent='shipped';st.classList.add('done')};if(matchMedia('(prefers-reduced-motion: reduce)').matches){items.forEach(l=>l.classList.add('on'));done();return}items.forEach((l,i)=>setTimeout(()=>{l.classList.add('on');if(i===items.length-1)done()},300+i*520))})();
+</script>
 </body>
 </html>
