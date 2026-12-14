@@ -12,7 +12,7 @@ Static site for outsetworks.com, served by GitHub Pages from this repo (keep `CN
 ## Development guidelines
 
 - Do not add HTML comments to any files.
-- Never write the email address in plain text. Use `<a href="#" data-email="c2FtQG91dHNldHdvcmtzLmNvbQ==">`. `assets/site.js` decodes it when it scrolls into view.
+- Never write the email address in plain text. Use `<a href="#" data-email="aGVsbG9Ab3V0c2V0d29ya3MuY29t">`. `assets/site.js` decodes it when it scrolls into view.
 - Plausible only starts on outsetworks.com hostnames, so local previews are not counted.
 
 ## Design guidelines
