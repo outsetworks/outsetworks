@@ -5,7 +5,7 @@ Static site for outsetworks.com, served by GitHub Pages from this repo (keep `CN
 ## Structure
 
 - Pages: `index.html`, `404.html`, and `<page>/index.html` for fractional-cto, consultancy, product-building, ai, products, about, contact, privacy and legal.
-- Shared styles and script: `assets/site.css`, `assets/site.js`. Fonts (Geist, Geist Mono, OFL) are self-hosted in `assets/fonts/`.
+- Shared styles and script: `assets/site.css`, `assets/site.js`. Fonts (Geist, OFL) are self-hosted in `assets/fonts/`.
 - Header, footer, head tags and the Plausible snippet are repeated in every page. Change them in all pages together.
 - Add new pages to `sitemap.xml`.
 
@@ -18,5 +18,5 @@ Static site for outsetworks.com, served by GitHub Pages from this repo (keep `CN
 ## Design guidelines
 
 - Palette: canvas `#F2F4F3`, panel `#FFFFFF`, ink `#0E1A16`, muted `#56635E`, line `#D9DFDC`, green `#0A7F5A`, brand orange `#FF6A00` (mark and human checkpoints only, never text).
-- Type: Geist for everything; Geist Mono only for terminal-style content.
+- Type: Geist for everything.
 - Always check mobile viewports (390px) as well as desktop.
