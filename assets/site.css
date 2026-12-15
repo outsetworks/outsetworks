@@ -131,7 +131,7 @@ section.row{padding:56px 0}
 .fcols>div:first-child{grid-column:1/-1}
 }
 @media (max-width:640px){
-.bar{height:auto;flex-wrap:wrap;padding:14px 0 10px;row-gap:8px}
+.wrap.bar{height:auto;flex-wrap:wrap;padding:14px 18px 10px;row-gap:8px}
 .bar nav{display:block;width:100%;overflow-x:auto}
 .bar nav ul{gap:20px;padding-bottom:4px}
 .bar nav a{white-space:nowrap}
