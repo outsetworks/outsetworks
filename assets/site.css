@@ -57,7 +57,8 @@ picture img{display:block;width:100%;height:100%;object-fit:cover}
 .cto{grid-column:1/-1;background:var(--coal);color:#fff}
 .cto .txt{width:50%}
 .cto .names{max-width:17em}
-.does{margin-top:26px}
+.does{margin-top:26px;list-style:disc;padding-left:1.1em}
+.does li::marker{color:var(--amber)}
 .does li{padding:6px 0;font-size:1.125rem;font-weight:500}
 .cto h4{color:var(--amber)}
 .cto .art{position:absolute;inset:0;z-index:-1}
