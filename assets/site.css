@@ -67,7 +67,6 @@ picture img{display:block;width:100%;height:100%;object-fit:cover}
 .adv{display:flex;flex-direction:column}
 .adv .art{flex:1 0 300px;min-height:0;height:300px}
 .adv .art img{object-position:50% 100%}
-.adv .strong{font-weight:700}
 .bld{display:flex;flex-direction:column;background:var(--amber)}
 .bld .art{margin-top:auto;aspect-ratio:1348/644}
 .career{background:var(--ink);color:#fff;padding:112px 0}
